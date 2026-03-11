@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1600mm Drop-In Baths — Australia</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #f5f5f5; color: #333; line-height: 1.6;
+    padding: 1.5rem 1rem 3rem;
+  }
+  .container { max-width: 1200px; margin: 0 auto; }
+
+  h1 { font-size: 2rem; margin-bottom: 0.25rem; }
+  .subtitle { color: #666; margin-bottom: 1rem; font-size: 1.1rem; }
+
+  /* --- Tabs --- */
+  .tab-bar {
+    display: flex; gap: 0; border-bottom: 3px solid #2c3e50;
+    margin-bottom: 1.5rem; flex-wrap: wrap;
+  }
+  .tab-btn {
+    padding: 0.6rem 1.2rem; border: 1px solid #ccc; border-bottom: none;
+    border-radius: 6px 6px 0 0; background: #e8e8e8; cursor: pointer;
+    font-size: 0.9rem; font-weight: 600; color: #555;
+    margin-right: 3px; transition: all 0.15s; position: relative; bottom: -1px;
+  }
+  .tab-btn:hover { background: #ddd; }
+  .tab-btn.active {
+    background: #2c3e50; color: #fff; border-color: #2c3e50;
+  }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  /* --- Shared boxes --- */
+  .info-box {
+    border-radius: 8px; padding: 1.25rem; margin-bottom: 1.5rem;
+  }
+  .info-box h2 { font-size: 1.15rem; margin-bottom: 0.5rem; }
+  .info-box p, .info-box li { font-size: 0.95rem; }
+  .info-box ul { margin: 0.5rem 0 0.5rem 1.5rem; }
+  .info-box li { margin-bottom: 0.3rem; }
+  .blue-box { background: #e8f4fd; border: 1px solid #b8daef; }
+  .blue-box h2 { color: #1a5276; }
+  .green-box { background: #eafaf1; border: 1px solid #a9dfbf; }
+  .green-box h2 { color: #1e8449; }
+  .orange-box { background: #fef5e7; border: 1px solid #f9e79f; }
+  .orange-box h2 { color: #935116; }
+  .purple-box { background: #f4ecf7; border: 1px solid #d7bde2; }
+  .purple-box h2 { color: #6c3483; }
+  .red-box { background: #fdedec; border: 1px solid #f5b7b1; }
+  .red-box h2 { color: #922b21; }
+  .grey-box { background: #f2f3f4; border: 1px solid #d5d8dc; }
+  .grey-box h2 { color: #2c3e50; }
+
+  /* --- Sort bar --- */
+  .sort-bar {
+    display: flex; gap: 0.75rem; align-items: center;
+    margin-bottom: 1.5rem; flex-wrap: wrap;
+  }
+  .sort-bar label { font-weight: 600; font-size: 0.9rem; }
+  .sort-bar button {
+    padding: 0.4rem 0.9rem; border: 1px solid #ccc; border-radius: 4px;
+    background: #fff; cursor: pointer; font-size: 0.85rem; transition: all 0.15s;
+  }
+  .sort-bar button:hover { background: #e0e0e0; }
+  .sort-bar button.active { background: #2c3e50; color: #fff; border-color: #2c3e50; }
+
+  /* --- Bath cards --- */
+  .bath-card {
+    background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    margin-bottom: 1.5rem; overflow: hidden;
+    display: grid; grid-template-columns: 300px 1fr; min-height: 320px;
+  }
+  @media (max-width: 800px) { .bath-card { grid-template-columns: 1fr; } }
+  .bath-img {
+    background: #fafafa; display: flex; align-items: center; justify-content: center;
+    padding: 1rem; min-height: 250px;
+  }
+  .bath-img img { max-width: 100%; max-height: 280px; object-fit: contain; }
+  .bath-info { padding: 1.25rem 1.5rem; }
+  .bath-info h3 { font-size: 1.25rem; margin-bottom: 0.15rem; }
+  .bath-info .manufacturer { color: #888; font-size: 0.9rem; margin-bottom: 0.75rem; }
+  .price { font-size: 1.4rem; font-weight: 700; color: #27ae60; margin-bottom: 0.75rem; }
+  .price .price-note { font-size: 0.8rem; font-weight: 400; color: #999; }
+  .specs-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 0.3rem 1.5rem; margin-bottom: 0.75rem;
+  }
+  .spec-item { font-size: 0.88rem; }
+  .spec-item .label { color: #888; }
+  .spec-item .value { font-weight: 600; }
+  .description {
+    font-size: 0.9rem; color: #555; margin-bottom: 0.75rem;
+    border-top: 1px solid #eee; padding-top: 0.75rem;
+  }
+  .links a {
+    display: inline-block; padding: 0.35rem 0.75rem;
+    background: #2c3e50; color: #fff; border-radius: 4px;
+    text-decoration: none; font-size: 0.82rem; margin-right: 0.5rem;
+    margin-bottom: 0.35rem; transition: background 0.15s;
+  }
+  .links a:hover { background: #1a252f; }
+
+  .depth-badge {
+    display: inline-block; padding: 0.15rem 0.5rem;
+    background: #f0e6ff; color: #6c3483; border-radius: 3px;
+    font-size: 0.8rem; font-weight: 600; margin-left: 0.5rem;
+  }
+  .material-badge {
+    display: inline-block; padding: 0.15rem 0.5rem;
+    border-radius: 3px; font-size: 0.78rem; font-weight: 600;
+  }
+  .material-badge.steel { background: #fdebd0; color: #935116; }
+  .material-badge.acrylic { background: #d6eaf8; color: #1b4f72; }
+
+  /* --- Comparison table --- */
+  .comparison-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.85rem; }
+  .comparison-table th, .comparison-table td {
+    padding: 0.6rem 0.75rem; border: 1px solid #ddd; text-align: left;
+  }
+  .comparison-table th { background: #2c3e50; color: #fff; font-weight: 600; }
+  .comparison-table tr:nth-child(even) { background: #f9f9f9; }
+  .comparison-table tr:hover { background: #eef; }
+
+  .section-title {
+    font-size: 1.4rem; margin: 2rem 0 1rem;
+    border-bottom: 2px solid #2c3e50; padding-bottom: 0.5rem;
+  }
+
+  /* --- Guide content --- */
+  .guide-section { margin-bottom: 2rem; }
+  .guide-section h3 { font-size: 1.2rem; margin-bottom: 0.75rem; color: #2c3e50; }
+  .guide-section h4 { font-size: 1.05rem; margin: 1rem 0 0.5rem; color: #444; }
+  .guide-section p { margin-bottom: 0.75rem; font-size: 0.95rem; }
+
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin: 1rem 0; }
+  @media (max-width: 700px) { .two-col { grid-template-columns: 1fr; } }
+
+  .feature-card {
+    background: #fff; border-radius: 8px; padding: 1.25rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08); margin-bottom: 1rem;
+  }
+  .feature-card h4 {
+    font-size: 1.05rem; margin-bottom: 0.5rem; color: #2c3e50;
+    border-bottom: 1px solid #eee; padding-bottom: 0.4rem;
+  }
+  .feature-card p { font-size: 0.92rem; margin-bottom: 0.5rem; }
+  .feature-card .verdict {
+    font-size: 0.88rem; font-weight: 600; color: #1e8449;
+    background: #eafaf1; padding: 0.4rem 0.75rem; border-radius: 4px;
+    margin-top: 0.5rem; display: inline-block;
+  }
+
+  .depth-diagram {
+    background: #fff; border: 1px solid #ddd; border-radius: 8px;
+    padding: 1.5rem; margin: 1rem 0; font-family: monospace; font-size: 0.85rem;
+    line-height: 1.8; white-space: pre; overflow-x: auto;
+  }
+
+  .height-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+  .height-table th, .height-table td {
+    padding: 0.5rem 0.75rem; border: 1px solid #ddd; text-align: left;
+  }
+  .height-table th { background: #34495e; color: #fff; }
+  .height-table .good { background: #eafaf1; }
+  .height-table .ok { background: #fef9e7; }
+  .height-table .tight { background: #fdedec; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>1600mm Drop-In Bathtubs</h1>
+<p class="subtitle">Available in Australia &mdash; 12 models found, March 2026</p>
+
+<!-- ===== TAB BAR ===== -->
+<div class="tab-bar">
+  <button class="tab-btn active" onclick="switchTab('models')">Models</button>
+  <button class="tab-btn" onclick="switchTab('materials')">Materials</button>
+  <button class="tab-btn" onclick="switchTab('depth')">Depth &amp; Height</button>
+  <button class="tab-btn" onclick="switchTab('comfort')">Comfort</button>
+  <button class="tab-btn" onclick="switchTab('features')">Features &amp; Jargon</button>
+</div>
+
+<!-- ================================================================ -->
+<!-- TAB 1: MODELS                                                     -->
+<!-- ================================================================ -->
+<div id="tab-models" class="tab-panel active">
+
+<div class="info-box blue-box">
+  <h2>Your Space</h2>
+  <p><strong>Total length:</strong> 2870mm (bath + shower side by side)<br>
+  <strong>Bath length:</strong> 1600mm &rarr; leaves <strong>1270mm</strong> for shower<br>
+  <strong>With 150mm head-end hob:</strong> 1750mm bath zone &rarr; <strong>1120mm</strong> shower (very comfortable)<br>
+  <strong>Standard width:</strong> 700mm (most models) &mdash; Vizzini Oasis is wider at 740mm</p>
+</div>
+
+<div class="info-box green-box">
+  <h2>Depth Recommendation</h2>
+  <p><strong>Target: 410&ndash;420mm external height.</strong> This gives roughly 350&ndash;380mm of internal bathing depth (after rim &amp; base).
+  Most 1600mm models fall in the 390&ndash;420mm range. Below 390mm (Paco Jaanson at 375mm) will feel noticeably shallower.
+  The V&amp;B Targa at 440mm is the deepest. None of these retailers list internal depth separately &mdash;
+  as a rule of thumb, subtract ~40&ndash;50mm from external height for usable water depth.</p>
+</div>
+
+<div class="sort-bar">
+  <label>Sort by:</label>
+  <button class="active" onclick="sortCards('price')">Price (low &rarr; high)</button>
+  <button onclick="sortCards('depth')">Depth (deep &rarr; shallow)</button>
+  <button onclick="sortCards('capacity')">Capacity</button>
+  <button onclick="sortCards('warranty')">Warranty</button>
+</div>
+
+<div id="cards">
+
+<!-- 1. Paco Jaanson Nueva -->
+<div class="bath-card" data-price="489" data-depth="375" data-capacity="155" data-warranty="10">
+  <div class="bath-img"><img src="images/paco-jaanson-nueva.png" alt="Paco Jaanson Nueva 1600"></div>
+  <div class="bath-info">
+    <h3>Nueva 1600mm Drop-In Bath</h3>
+    <p class="manufacturer">Paco Jaanson <span class="material-badge steel">Enamelled Steel</span></p>
+    <div class="price">$489 <span class="price-note">sale ($538 RRP)</span></div>
+    <div class="specs-grid">
+      <div class="spec-item"><span class="label">Dimensions:</span> <span class="value">1600 &times; 700 &times; 375mm</span></div>
+      <div class="spec-item"><span class="label">Est. Internal Depth:</span> <span class="value">~325&ndash;335mm</span></div>
+      <div class="spec-item"><span class="label">Capacity:</span> <span class="value">155 litres</span></div>
+      <div class="spec-item"><span class="label">Weight:</span> <span class="value">42 kg</span></div>
+      <div class="spec-item"><span class="label">Warranty:</span> <span class="value">10 years</span></div>
+      <div class="spec-item"><span class="label">Waste:</span> <span class="value">End, sold separately</span></div>
+    </div>
+    <p class="description">Budget island-style bath (no tile lip). Anti-slip, scratch-resistant enamelled steel. High gloss sanitary-grade finish. Also available in 1500 &amp; 1700mm. No overflow included.</p>
+    <div class="links">
+      <a href="https://pacojaanson.com.au/product/nueva-steel-1600mm-drop-in-bath-enamelled/" target="_blank">Paco Jaanson</a>
+      <a href="https://thebathroomplace.com.au/products/copy-of-nueva-baths-1500-drop-in-bath-val-nuevahu160" target="_blank">The Bathroom Place</a>
+    </div>
+  </div>
+</div>
+
+<!-- 2. Vizzini Oasis -->
+<div class="bath-card" data-price="639" data-depth="420" data-capacity="0" data-warranty="15">
+  <div class="bath-img"><img src="images/vizzini-oasis.jpg" alt="Vizzini Oasis 1600"></div>
+  <div class="bath-info">
+    <h3>Oasis 1600mm Drop-In Bath</h3>
+    <p class="manufacturer">Vizzini (Australia) <span class="material-badge acrylic">Lucite Acrylic</span></p>
+    <div class="price">$639</div>
+    <div class="specs-grid">
+      <div class="spec-item"><span class="label">Dimensions:</span> <span class="value">1600 &times; 740 &times; 420mm</span></div>
+      <div class="spec-item"><span class="label">Est. Internal Depth:</span> <span class="value">~370&ndash;380mm</span></div>
+      <div class="spec-item"><span class="label">Width:</span> <span class="value">740mm (widest!)</span></div>
+      <div class="spec-item"><span class="label">Capacity:</span> <span class="value">Not listed</span></div>
+      <div class="spec-item"><span class="label">Warranty:</span> <span class="value">15 years</span></div>
+      <div class="spec-item"><span class="label">Waste:</span> <span class="value">40mm, sold separately</span></div>
+    </div>
+    <p class="description">Graceful curved profile with smooth interior. Premium Lucite acrylic. Optional tiling bead for seamless integration (+$12). Widest bath at 740mm. Also available in 1400, 1500, 1700mm.</p>
+    <div class="links">
+      <a href="https://www.vizzini.com.au/vizzini-oasis-drop-in-bath-white-1600mm-l-x-740mm-w-x-420mm-h.html" target="_blank">Vizzini</a>
+      <a href="https://www.templeandwebster.com.au/Oasis-Drop-In-Bath-Oas1-VIZZ1084.html" target="_blank">Temple &amp; Webster</a>
+    </div>
+  </div>
+</div>
+
+<!-- 3. Bette Start -->
+<div class="bath-card" data-price="649" data-depth="420" data-capacity="103" data-warranty="30">
+  <div class="bath-img"><img src="images/bette-start.jpg" alt="Bette Start 1600"></div>
+  <div class="bath-info">
+    <h3>BetteStart 1600mm Drop-In Bath</h3>
+    <p class="manufacturer">Bette (Germany) <span class="material-badge steel">Glazed Steel Enamel</span></p>
+    <div class="price">$649 <span class="price-note">($739&ndash;$1,199 elsewhere)</span></div>
+    <div class="specs-grid">
+      <div class="spec-item"><span class="label">Dimensions:</span> <span class="value">1600 &times; 700 &times; 420mm</span></div>
+      <div class="spec-item"><span class="label">Est. Internal Depth:</span> <span class="value">~370&ndash;380mm</span></div>
+      <div class="spec-item"><span class="label">Capacity:</span> <span class="value">103 litres</span></div>
+      <div class="spec-item"><span class="label">Steel:</span> <span class="value">2.4mm enamel-coated</span></div>
+      <div class="spec-item"><span class="label">Warranty:</span> <span class="value">30 years</span></div>
+      <div class="spec-item"><span class="label">Waste:</span> <span class="value">Sold separately</span></div>
+    </div>
+    <p class="description">Entry-level Bette. Classic design with ergonomic back angle. Linear outer design with softly curved inside. Includes tiling lip. BetteGlaze finish. No overflow in base model.</p>
+    <div class="links">
+      <a href="https://bdlt.com.au/products/bette-start-bath-1600x700-no-overflow" target="_blank">BDLT ($649)</a>
+      <a href="https://designerbathrooms.com.au/product/bettestart-1500-drop-in-bath/" target="_blank">Designer Bathrooms</a>
+    </div>
+  </div>
+</div>
+
+<!-- 4. Kaldewei Eurowa -->
+<div class="bath-card" data-price="699" data-depth="390" data-capacity="142" data-warranty="10">
+  <div class="bath-img"><img src="images/kaldewei-eurowa.png" alt="Kaldewei Eurowa 1600"></div>
+  <div class="bath-info">
+    <h3>Eurowa 311 &mdash; 1600mm Inset Bath</h3>
+    <p class="manufacturer">Kaldewei (Germany) <span class="material-badge steel">Steel Enamel (2mm)</span></p>
+    <div class="price">$699 <span class="price-note">(no overflow) / $863&ndash;$899 with overflow</span></div>
+    <div class="specs-grid">
+      <div class="spec-item"><span class="label">Dimensions:</span> <span class="value">1600 &times; 700 &times; 390mm</span></div>
+      <div class="spec-item"><span class="label">Est. Internal Depth:</span> <span class="value">~340&ndash;350mm</span></div>
+      <div class="spec-item"><span class="label">Capacity:</span> <span class="value">72L usable / 142L full</span></div>
+      <div class="spec-item"><span class="label">Weight:</span> <span class="value">~25 kg</span></div>
+      <div class="spec-item"><span class="label">Warranty:</span> <span class="value">10 years</span></div>
+      <div class="spec-item"><span class="label">Steel:</span> <span class="value">2mm (thinner/budget)</span></div>
+    </div>
+    <p class="description">Kaldewei's entry-level bath. Thinner 2mm steel (vs 3.5mm on other models), shorter 10-year warranty. Shallowest profile at 390mm. Made in Germany. Recyclable steel enamel. Available with or without overflow.</p>
+    <div class="links">
+      <a href="https://www.eands.com.au/kaldewei-013111-eurowa-1600-inset-bath" target="_blank">e&amp;s</a>
+      <a href="https://www.8appliances.com.au/products/kaldewei-01-311-eurowa-1600mm-bath" target="_blank">8Appliances</a>
+      <a href="https://www.bathe.net.au/products/kaldewei-eurowa-1600-x-700-x-390/" target="_blank">Bathe</a>
+    </div>
+  </div>
+</div>
+
+<!-- 5. Parisi Envy -->
+<div class="bath-card" data-price="995" data-depth="390" data-capacity="163" data-warranty="15">
+  <div class="bath-img"><img src="images/parisi-envy.jpg" alt="Parisi Envy 1600"></div>
+  <div class="bath-info">
+    <h3>Envy 1600 Inset Bath</h3>
+    <p class="manufacturer">Parisi (Made in Italy) <span class="material-badge steel">Porcelain Enamel Steel</span></p>
+    <div class="price">$995</div>
+    <div class="specs-grid">
+      <div class="spec-item"><span class="label">Dimensions:</span> <span class="value">1600 &times; 700 &times; 390mm</span></div>
+      <div class="spec-item"><span class="label">Est. Internal Depth:</span> <span class="value">~340&ndash;350mm</span></div>
+      <div class="spec-item"><span class="label">Capacity:</span> <span class="value">163 litres</span></div>
+      <div class="spec-item"><span class="label">Warranty:</span> <span class="value">15 years</span></div>
+      <div class="spec-item"><span class="label">Overflow:</span> <span class="value">Not included</span></div>
+      <div class="spec-item"><span class="label">Waste:</span> <span class="value">40mm, sold separately</span></div>
+    </div>
+    <p class="description">Clean, classic rectangular lines. Porcelain enamel steel. Made in Italy. Showroom display at Harvey Norman Auburn Flagship (NSW). Gloss white finish.</p>
+    <div class="links">
+      <a href="https://parisi.com.au/products/envy-1600-inset-bath" target="_blank">Parisi</a>
+    </div>
+  </div>
+</div>
+
+<!-- 6. Kaldewei Saniform Plus -->
+<div class="bath-card" data-price="999" data-depth="410" data-capacity="93" data-warranty="30">
+  <div class="bath-img"><img src="images/kaldewei-saniform-plus.gif" alt="Kaldewei Saniform Plus 1600"></div>
+  <div class="bath-info">
+    <h3>Saniform Plus 362 &mdash; 1600mm</h3>
+    <p class="manufacturer">Kaldewei (Germany) <span class="material-badge steel">Steel Enamel (3.5mm)</span></p>
+    <div class="price">$999 <span class="price-note">(no overflow) / $1,358 with overflow + legs</span></div>
+    <div class="specs-grid">
+      <div class="spec-item"><span class="label">Dimensions:</span> <span class="value">1600 &times; 700 &times; 410mm</span></div>
+      <div class="spec-item"><span class="label">Internal Depth:</span> <span class="value">~400mm (mfr data)</span></div>
+      <div class="spec-item"><span class="label">Capacity:</span> <span class="value">93 litres</span></div>
+      <div class="spec-item"><span class="label">Weight:</span> <span class="value">45 kg</span></div>
+      <div class="spec-item"><span class="label">Warranty:</span> <span class="value">30 years</span></div>
+      <div class="spec-item"><span class="label">Height w/ legs:</span> <span class="value">545&ndash;560mm</span></div>
+    </div>
+    <p class="description">Classic mid-range Kaldewei. 3.5mm premium steel, 30-year warranty. Ergonomic body-form design with single seater. Foot-end waste. Optional leg set (~$79). Made in Germany.</p>
+    <div class="links">
+      <a href="https://www.whitebathroom.com.au/product/kaldewei-saniform-plus-no-overflow/" target="_blank">White Bathroom</a>
+      <a href="https://www.cassbrothers.com.au/products/kaldewei-saniform-plus-built-in-bath-w-overflow-1600-x-700-x-410mm-add-leg-kit" target="_blank">Cass Brothers</a>
+    </div>
+  </div>
+</div>
+
+<!-- 7. Bette Select -->
+<div class="bath-card" data-price="1039" data-depth="420" data-capacity="119" data-warranty="30">
+  <div class="bath-img"><img src="images/bette-select.jpg" alt="Bette Select 1600"></div>
+  <div class="bath-info">
+    <h3>BetteSelect 1600mm Drop-In Bath</h3>
+    <p class="manufacturer">Bette (Germany) <span class="material-badge steel">Glazed Titanium Steel</span></p>
+    <div class="price">$1,039 <span class="price-note">(no overflow) / $1,199&ndash;$1,506 with overflow</span></div>
+    <div class="specs-grid">
+      <div class="spec-item"><span class="label">Dimensions:</span> <span class="value">1600 &times; 700 &times; 420mm</span></div>
+      <div class="spec-item"><span class="label">Est. Internal Depth:</span> <span class="value">~370&ndash;380mm</span></div>
+      <div class="spec-item"><span class="label">Capacity:</span> <span class="value">119 litres</span></div>
+      <div class="spec-item"><span class="label">Weight:</span> <span class="value">45 kg</span></div>
+      <div class="spec-item"><span class="label">Warranty:</span> <span class="value">30 years</span></div>
+      <div class="spec-item"><span class="label">Bathing Length:</span> <span class="value">1,200mm</span></div>
+    </div>
+    <p class="description">Central outlet &mdash; comfortable for two people. Generous standing area doubles as shower. BetteGlaze finish. Sound-dampening anti-vibration mats included. Available with optional integrated bath filler. 52mm drain.</p>
+    <div class="links">
+      <a href="https://thebathroombiz.com.au/products/bette-select-bath" target="_blank">Bathroom Biz ($1,039)</a>
+      <a href="https://www.cassbrothers.com.au/products/bette-betteselect-1600-d-in-bath-wh-oflw-waste" target="_blank">Cass Brothers</a>
+      <a href="https://brandsdirectonline.com.au/products/b1303b" target="_blank">Brands Direct</a>
+    </div>
+  </div>
+</div>
+
+<!-- 8. V&B Targa -->
+<div class="bath-card" data-price="1099" data-depth="440" data-capacity="0" data-warranty="10">
+  <div class="bath-img"><img src="images/vb-targa.jpg" alt="Villeroy & Boch Targa 1600"></div>
+  <div class="bath-info">
+    <h3>Targa 1600mm Built-In Bath <span class="depth-badge">Deepest</span></h3>
+    <p class="manufacturer">Villeroy &amp; Boch (Germany) <span class="material-badge acrylic">Reinforced Acrylic</span></p>
+    <div class="price">$1,099 <span class="price-note">($1,249 at Sydney Bathroomware)</span></div>
+    <div class="specs-grid">
+      <div class="spec-item"><span class="label">Dimensions:</span> <span class="value">1600 &times; 700 &times; 440mm</span></div>
+      <div class="spec-item"><span class="label">Est. Internal Depth:</span> <span class="value">~390&ndash;400mm</span></div>
+      <div class="spec-item"><span class="label">Weight:</span> <span class="value">50 kg</span></div>
+      <div class="spec-item"><span class="label">Warranty:</span> <span class="value">10 years</span></div>
+      <div class="spec-item"><span class="label">Waste:</span> <span class="value">Centre (included)</span></div>
+      <div class="spec-item"><span class="label">Overflow:</span> <span class="value">Included</span></div>
+    </div>
+    <p class="description">Deepest bath in this lineup at 440mm. Centre waste with integrated overflow. Wide interior designed for two-person bathing. Integral lumbar supports. Adjustable feet included. 275 years of V&amp;B heritage. <strong>Note: out of stock at Sydney Bathroomware.</strong></p>
+    <div class="links">
+      <a href="https://designerbathrooms.com.au/product/villeroy-boch-targa-1600-1700-1800-bath/" target="_blank">Designer Bathrooms</a>
+      <a href="https://www.sydneybathroomware.com.au/bathroom-baths/villeroy-and-boch-1600mm-targa-built-in-acrylic-bath/" target="_blank">Sydney Bathroomware</a>
+    </div>
+  </div>
+</div>
+
+<!-- 9. Bette Form -->
+<div class="bath-card" data-price="1199" data-depth="420" data-capacity="103" data-warranty="30">
+  <div class="bath-img"><img src="images/bette-form.png" alt="Bette Form 1600"></div>
+  <div class="bath-info">
+    <h3>BetteForm 1600mm Drop-In Bath</h3>
+    <p class="manufacturer">Bette (Germany) <span class="material-badge steel">Glazed Titanium Steel (1.6mm)</span></p>
+    <div class="price">$1,199 <span class="price-note">(sale, RRP $1,339)</span></div>
+    <div class="specs-grid">
+      <div class="spec-item"><span class="label">Dimensions:</span> <span class="value">1600 &times; 700 &times; 420mm</span></div>
+      <div class="spec-item"><span class="label">Est. Internal Depth:</span> <span class="value">~370&ndash;380mm</span></div>
+      <div class="spec-item"><span class="label">Capacity:</span> <span class="value">103&ndash;108 litres</span></div>
+      <div class="spec-item"><span class="label">Weight:</span> <span class="value">42.3 kg</span></div>
+      <div class="spec-item"><span class="label">Warranty:</span> <span class="value">30 years</span></div>
+      <div class="spec-item"><span class="label">Drain:</span> <span class="value">52mm</span></div>
+    </div>
+    <p class="description">Classic shape with ergonomic sloping back. Single-ended bath. Tiling lip included (extends to ~1900mm with lip). BetteGlaze finish. No overflow in base model. Available in five sizes.</p>
+    <div class="links">
+      <a href="https://www.cassbrothers.com.au/products/bette-form-1600-glazed-titanium-drop-in-bath-no-overflow-or-waste" target="_blank">Cass Brothers</a>
+      <a href="https://brandsdirectonline.com.au/products/b2942b" target="_blank">Brands Direct</a>
+      <a href="https://bathroomsupplies.net.au/product/bette-form-bath-1600mm-drop-in-steel-bath-no-overflow/" target="_blank">Bathroom Supplies Brisbane</a>
+    </div>
+  </div>
+</div>
+
+<!-- 10. Kaldewei Cayono -->
+<div class="bath-card" data-price="1376" data-depth="410" data-capacity="107" data-warranty="30">
+  <div class="bath-img"><img src="images/kaldewei-cayono.jpg" alt="Kaldewei Cayono 1600"></div>
+  <div class="bath-info">
+    <h3>Cayono 748 &mdash; 1600mm Inset Bath <span class="depth-badge">Shower-Bath</span></h3>
+    <p class="manufacturer">Kaldewei (Germany) <span class="material-badge steel">Steel Enamel (3.5mm)</span></p>
+    <div class="price">$1,376 <span class="price-note">(standard) / $1,529 (Mary Noall)</span></div>
+    <div class="specs-grid">
+      <div class="spec-item"><span class="label">Dimensions:</span> <span class="value">1600 &times; 700 &times; 410mm</span></div>
+      <div class="spec-item"><span class="label">Est. Internal Depth:</span> <span class="value">~360&ndash;370mm</span></div>
+      <div class="spec-item"><span class="label">Capacity:</span> <span class="value">107 litres</span></div>
+      <div class="spec-item"><span class="label">Weight:</span> <span class="value">45 kg</span></div>
+      <div class="spec-item"><span class="label">Warranty:</span> <span class="value">30 years</span></div>
+      <div class="spec-item"><span class="label">Overflow options:</span> <span class="value">Chrome / White / Matt Black</span></div>
+    </div>
+    <p class="description"><strong>Designed as a shower-bath combo.</strong> Steep sides maximise interior space. Flat bottom for comfortable showering at one end. Highest capacity (107L) at the 410mm depth. Waste &amp; overflow included. Made in Germany.</p>
+    <div class="links">
+      <a href="https://www.8appliances.com.au/products/kaldewei-01-748-cayono-1600mm-bath" target="_blank">8Appliances ($1,376)</a>
+      <a href="https://marynoall.com.au/products/kaldewei-cayono-1600mm" target="_blank">Mary Noall</a>
+      <a href="https://www.sydneybathroomware.com.au/shower-baths/kaldewei-cayono-1600x700mm-inset-bath-with-white-overflow/" target="_blank">Sydney Bathroomware</a>
+    </div>
+  </div>
+</div>
+
+<!-- 11. Posh Bristol -->
+<div class="bath-card" data-price="1400" data-depth="390" data-capacity="230" data-warranty="10">
+  <div class="bath-img"><img src="images/posh-bristol.jpg" alt="Posh Bristol 1600"></div>
+  <div class="bath-info">
+    <h3>Bristol 1600mm Inset Bath</h3>
+    <p class="manufacturer">Posh (Reece Group, Australia) <span class="material-badge steel">Enamelled Pressed Steel (1.5mm)</span></p>
+    <div class="price">Contact Reece <span class="price-note">(trade pricing, est. ~$400&ndash;$600)</span></div>
+    <div class="specs-grid">
+      <div class="spec-item"><span class="label">Dimensions:</span> <span class="value">1600 &times; 700 &times; 390mm</span></div>
+      <div class="spec-item"><span class="label">Est. Internal Depth:</span> <span class="value">~340&ndash;350mm</span></div>
+      <div class="spec-item"><span class="label">Capacity:</span> <span class="value">230 litres</span></div>
+      <div class="spec-item"><span class="label">Weight capacity:</span> <span class="value">200 kg</span></div>
+      <div class="spec-item"><span class="label">Warranty:</span> <span class="value">10 yrs domestic / 1 yr commercial</span></div>
+      <div class="spec-item"><span class="label">Waste:</span> <span class="value">End, 40mm, not included</span></div>
+    </div>
+    <p class="description">Builder-grade workhorse from Reece's own brand. Island-style (no tile lip). Suitable for retrofits and new builds. 1.5mm pressed steel. Overflow and plug/waste not included. Price only available via Reece stores.</p>
+    <div class="links">
+      <a href="https://www.reece.com.au/product/posh-bristol-enamelled-pressed-steel-inset-bath-1723558" target="_blank">Reece</a>
+    </div>
+  </div>
+</div>
+
+<!-- 12. Kaldewei Puro -->
+<div class="bath-card" data-price="1984" data-depth="420" data-capacity="105" data-warranty="30">
+  <div class="bath-img"><img src="images/kaldewei-puro.png" alt="Kaldewei Puro 1600"></div>
+  <div class="bath-info">
+    <h3>Puro 684 &mdash; 1600mm Inset Bath <span class="depth-badge">Premium</span></h3>
+    <p class="manufacturer">Kaldewei (Germany) <span class="material-badge steel">Steel Enamel (3.5mm)</span></p>
+    <div class="price">$1,984 <span class="price-note">(Sydney Bathroomware)</span></div>
+    <div class="specs-grid">
+      <div class="spec-item"><span class="label">Dimensions:</span> <span class="value">1600 &times; 700 &times; 420mm</span></div>
+      <div class="spec-item"><span class="label">Internal Depth:</span> <span class="value">~420mm</span></div>
+      <div class="spec-item"><span class="label">Overall Height:</span> <span class="value">552&ndash;572mm (with rim)</span></div>
+      <div class="spec-item"><span class="label">Capacity:</span> <span class="value">105 litres</span></div>
+      <div class="spec-item"><span class="label">Weight:</span> <span class="value">46 kg</span></div>
+      <div class="spec-item"><span class="label">Warranty:</span> <span class="value">30 years</span></div>
+    </div>
+    <p class="description">Kaldewei's premium purist design. Single sloping backrest for deep soaking. Side overflow with foot-end waste. Non-porous, scratch-resistant glass enamel. Pop-up waste &amp; overflow included. Options for multifiller, audio, hydrotherapy. Made in Germany.</p>
+    <div class="links">
+      <a href="https://www.sydneybathroomware.com.au/built-in-baths/kaldewei-puro-1600-x-700mm-built-in-side-white-overflow-bath-2/" target="_blank">Sydney Bathroomware</a>
+      <a href="https://candana.com.au/product/puro-1600-x-700mm/" target="_blank">Candana</a>
+      <a href="https://www.reece.com.au/product/kaldewei-puro-inset-bath-with-overflow-1600mm-x-2263407" target="_blank">Reece</a>
+    </div>
+  </div>
+</div>
+
+</div><!-- #cards -->
+
+<h2 class="section-title">Comparison Table</h2>
+<div style="overflow-x: auto;">
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Model</th><th>Manufacturer</th><th>Material</th><th>Price (AUD)</th>
+      <th>L &times; W &times; H (mm)</th><th>Est. Internal Depth</th>
+      <th>Capacity</th><th>Weight</th><th>Warranty</th><th>Overflow</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Paco Jaanson Nueva</td><td>Paco Jaanson</td><td>Enamelled steel</td><td>$489</td><td>1600&times;700&times;375</td><td>~325&ndash;335mm</td><td>155L</td><td>42 kg</td><td>10 yr</td><td>No</td></tr>
+    <tr><td>Vizzini Oasis</td><td>Vizzini (AU)</td><td>Lucite acrylic</td><td>$639</td><td>1600&times;740&times;420</td><td>~370&ndash;380mm</td><td>&mdash;</td><td>&mdash;</td><td>15 yr</td><td>No</td></tr>
+    <tr><td>Bette Start</td><td>Bette (DE)</td><td>Steel enamel 2.4mm</td><td>$649</td><td>1600&times;700&times;420</td><td>~370&ndash;380mm</td><td>103L</td><td>~30 kg</td><td>30 yr</td><td>No</td></tr>
+    <tr><td>Kaldewei Eurowa</td><td>Kaldewei (DE)</td><td>Steel enamel 2mm</td><td>$699</td><td>1600&times;700&times;390</td><td>~340&ndash;350mm</td><td>72L/142L</td><td>~25 kg</td><td>10 yr</td><td>Optional</td></tr>
+    <tr><td>Parisi Envy</td><td>Parisi (IT)</td><td>Porcelain enamel steel</td><td>$995</td><td>1600&times;700&times;390</td><td>~340&ndash;350mm</td><td>163L</td><td>&mdash;</td><td>15 yr</td><td>No</td></tr>
+    <tr><td>Kaldewei Saniform Plus</td><td>Kaldewei (DE)</td><td>Steel enamel 3.5mm</td><td>$999</td><td>1600&times;700&times;410</td><td>~400mm</td><td>93L</td><td>45 kg</td><td>30 yr</td><td>Optional</td></tr>
+    <tr><td>Bette Select</td><td>Bette (DE)</td><td>Glazed titanium steel</td><td>$1,039</td><td>1600&times;700&times;420</td><td>~370&ndash;380mm</td><td>119L</td><td>45 kg</td><td>30 yr</td><td>Optional</td></tr>
+    <tr><td>V&amp;B Targa</td><td>V&amp;B (DE)</td><td>Reinforced acrylic</td><td>$1,099</td><td>1600&times;700&times;440</td><td>~390&ndash;400mm</td><td>&mdash;</td><td>50 kg</td><td>10 yr</td><td>Included</td></tr>
+    <tr><td>Bette Form</td><td>Bette (DE)</td><td>Glazed titanium steel 1.6mm</td><td>$1,199</td><td>1600&times;700&times;420</td><td>~370&ndash;380mm</td><td>103L</td><td>42.3 kg</td><td>30 yr</td><td>No</td></tr>
+    <tr><td>Kaldewei Cayono</td><td>Kaldewei (DE)</td><td>Steel enamel 3.5mm</td><td>$1,376</td><td>1600&times;700&times;410</td><td>~360&ndash;370mm</td><td>107L</td><td>45 kg</td><td>30 yr</td><td>Included</td></tr>
+    <tr><td>Posh Bristol</td><td>Posh/Reece (AU)</td><td>Pressed steel 1.5mm</td><td>Contact Reece</td><td>1600&times;700&times;390</td><td>~340&ndash;350mm</td><td>230L</td><td>&mdash;</td><td>10 yr</td><td>No</td></tr>
+    <tr><td>Kaldewei Puro</td><td>Kaldewei (DE)</td><td>Steel enamel 3.5mm</td><td>$1,984</td><td>1600&times;700&times;420</td><td>~420mm</td><td>105L</td><td>46 kg</td><td>30 yr</td><td>Included</td></tr>
+  </tbody>
+</table>
+</div>
+
+<div class="info-box green-box" style="margin-top: 1.5rem;">
+  <h2>Notes</h2>
+  <p><strong>Internal depth:</strong> No Australian retailer listed internal bathing depth separately. Estimates = external height minus ~40&ndash;50mm for rim and base.</p>
+  <p style="margin-top:0.4rem"><strong>Prices:</strong> Gathered March 2026. Vary significantly between retailers. Reece (Posh Bristol) requires in-store enquiry.</p>
+</div>
+
+</div><!-- tab-models -->
+
+
+<!-- ================================================================ -->
+<!-- TAB 2: MATERIALS                                                  -->
+<!-- ================================================================ -->
+<div id="tab-materials" class="tab-panel">
+
+<h2 class="section-title">Materials Guide</h2>
+
+<p>There are really only <strong>two material families</strong> across these 12 baths. But quality tiers within steel enamel make a big practical difference.</p>
+
+<div class="two-col">
+
+<div class="info-box orange-box">
+  <h2>Steel Enamel (10 of 12 models)</h2>
+  <p>A steel base coated with <strong>vitreous enamel</strong> &mdash; essentially glass fused onto metal at ~850&deg;C. The result is a glass-hard, non-porous surface on a rigid metal shell.</p>
+  <p>Variants in this lineup:</p>
+  <ul>
+    <li><strong>Kaldewei steel enamel</strong> &mdash; pressed steel + glass enamel</li>
+    <li><strong>Bette glazed titanium steel</strong> &mdash; steel alloy with titanium + enamel (BetteGlaze)</li>
+    <li><strong>Porcelain enamel steel</strong> (Parisi) &mdash; same technology, Italian manufacturing</li>
+    <li><strong>Enamelled pressed steel</strong> (Posh, Paco Jaanson) &mdash; budget versions, thinner steel</li>
+  </ul>
+  <p>These are all fundamentally the same technology. The differences come down to steel thickness, enamel quality, and manufacturing precision.</p>
+</div>
+
+<div class="info-box blue-box">
+  <h2>Acrylic (2 of 12 models)</h2>
+  <p>A thermoformed <strong>acrylic sheet</strong> (plastic) reinforced underneath with fibreglass and/or a solid base board.</p>
+  <ul>
+    <li><strong>Vizzini Oasis</strong> &mdash; Lucite acrylic (premium acrylic brand)</li>
+    <li><strong>V&amp;B Targa</strong> &mdash; reinforced acrylic with solid base board</li>
+  </ul>
+  <p>Acrylic baths are moulded rather than pressed, allowing more complex curves. The V&amp;B Targa is at the premium end of acrylic; Vizzini is mid-range.</p>
+</div>
+
+</div><!-- two-col -->
+
+<h3 class="section-title">Steel Enamel Quality Tiers</h3>
+<p>Not all steel enamel baths are equal. The steel thickness is the single biggest differentiator:</p>
+
+<table class="comparison-table">
+  <thead>
+    <tr><th>Tier</th><th>Steel Thickness</th><th>Models</th><th>Warranty</th><th>What You Feel</th></tr>
+  </thead>
+  <tbody>
+    <tr class="tight"><td>Budget</td><td>1.5&ndash;2.0mm</td><td>Posh Bristol, Kaldewei Eurowa, Paco Jaanson Nueva</td><td>10 yr</td><td>Noticeable flex underfoot. Louder when filling. Lighter to handle.</td></tr>
+    <tr class="ok"><td>Mid</td><td>1.6&ndash;2.4mm</td><td>Bette Start, Bette Form</td><td>30 yr</td><td>Some flex but compensated by good enamel quality (BetteGlaze). Decent rigidity.</td></tr>
+    <tr class="good"><td>Premium</td><td>3.5mm</td><td>Kaldewei Saniform Plus, Cayono, Puro</td><td>30 yr</td><td>Rock-solid. No flex. Feels substantial underfoot. Quiet with anti-noise pads.</td></tr>
+    <tr class="good"><td>Premium</td><td>Titanium steel</td><td>Bette Select</td><td>30 yr</td><td>Similar to 3.5mm. Titanium alloy adds hardness. Anti-vibration mats included.</td></tr>
+  </tbody>
+</table>
+
+<h3 class="section-title">Head-to-Head Comparison</h3>
+
+<div class="feature-card">
+  <h4>Cleaning &amp; Maintenance</h4>
+  <div class="two-col">
+    <div>
+      <p><strong>Steel enamel:</strong> Use anything &mdash; Jif, Ajax, cream cleansers, even dilute bleach. The glass surface shrugs it off. Soap scum and grime sit <em>on</em> the surface and wipe away with a cloth. Weekly wipe-down is all it needs.</p>
+    </div>
+    <div>
+      <p><strong>Acrylic:</strong> Soft cloth and non-abrasive cleaners only. Avoid Jif/Ajax &mdash; they will dull the surface over time, creating micro-scratches that then trap dirt. Use spray-and-wipe or dedicated bath cleaners. More elbow grease required for soap scum.</p>
+    </div>
+  </div>
+  <span class="verdict">Winner: Steel enamel &mdash; clean with whatever you want, no special care needed</span>
+</div>
+
+<div class="feature-card">
+  <h4>Scratch &amp; Stain Resistance</h4>
+  <div class="two-col">
+    <div>
+      <p><strong>Steel enamel:</strong> Extremely hard glass surface. You'd need a sharp metal object to scratch it. Hair dye, bath bombs, red wine &mdash; nothing stains it. The surface is completely non-porous.</p>
+    </div>
+    <div>
+      <p><strong>Acrylic:</strong> Scratches relatively easily &mdash; a metal bath caddy, rough toy, or even coarse sponge can leave marks. Hair dye and strong pigments (e.g. purple bath bombs) can stain. Minor scratches can be buffed out with automotive polish, which is a plus.</p>
+    </div>
+  </div>
+  <span class="verdict">Winner: Steel enamel &mdash; practically bulletproof surface</span>
+</div>
+
+<div class="feature-card">
+  <h4>Longevity &amp; Colour Stability</h4>
+  <div class="two-col">
+    <div>
+      <p><strong>Steel enamel:</strong> 30&ndash;50+ years, often outlasting the bathroom itself. The enamel won't yellow, fade, or discolour. It's the same technology used on cast-iron baths from the 1950s that are still in daily use. A premium steel enamel bath looks identical at year 20 as it did on day 1.</p>
+    </div>
+    <div>
+      <p><strong>Acrylic:</strong> Typically 15&ndash;20 years before the surface shows wear. Can yellow over time, especially with UV exposure (bathroom windows) or certain cleaning chemicals. The gloss finish gradually dulls with use. Higher-quality acrylic (V&amp;B Targa) lasts longer than budget acrylic.</p>
+    </div>
+  </div>
+  <span class="verdict">Winner: Steel enamel &mdash; especially important for a drop-in bath cemented into a hob (hard to replace)</span>
+</div>
+
+<div class="feature-card">
+  <h4>Warmth to Touch</h4>
+  <div class="two-col">
+    <div>
+      <p><strong>Steel enamel:</strong> Feels cold when you first sit down. This is the main complaint about steel baths. It warms up within seconds once water hits it, and steel actually <em>retains</em> heat well (keeps bathwater warm longer). But that initial cold-bum moment is real.</p>
+    </div>
+    <div>
+      <p><strong>Acrylic:</strong> Warm to touch immediately &mdash; no cold shock. This is acrylic's genuine advantage. However, despite marketing claims, acrylic actually <em>loses</em> heat faster than steel enamel in most real-world tests. The water cools quicker.</p>
+    </div>
+  </div>
+  <span class="verdict">Depends: Acrylic wins the first-touch test, but steel keeps water warmer for longer</span>
+</div>
+
+<div class="feature-card">
+  <h4>Noise</h4>
+  <div class="two-col">
+    <div>
+      <p><strong>Steel enamel:</strong> Louder when filling &mdash; water hitting steel resonates. Budget thin-steel baths (Eurowa, Posh Bristol) are noticeably louder. Premium baths mitigate this: Bette includes anti-vibration mats, Kaldewei offers optional anti-noise pads. Once installed in a hob with sand/mortar bedding, noise is significantly reduced.</p>
+    </div>
+    <div>
+      <p><strong>Acrylic:</strong> Quieter during filling. The plastic absorbs sound rather than resonating. This is a genuine advantage if noise bothers you.</p>
+    </div>
+  </div>
+  <span class="verdict">Winner: Acrylic &mdash; though proper installation and anti-noise pads largely close the gap for steel</span>
+</div>
+
+<div class="feature-card">
+  <h4>Chip &amp; Impact Resistance</h4>
+  <div class="two-col">
+    <div>
+      <p><strong>Steel enamel:</strong> Chipping is rare but possible if you drop something heavy (a glass jar, not a shampoo bottle). Chips expose bare steel which can rust. Repair kits exist but the fix is visible. Prevention: don't drop heavy/hard objects.</p>
+    </div>
+    <div>
+      <p><strong>Acrylic:</strong> Won't chip &mdash; it'll dent or scratch instead, which is easier to repair. Significant impacts can crack acrylic, but this is rare in normal use. Minor damage is more forgiving.</p>
+    </div>
+  </div>
+  <span class="verdict">Slight edge: Acrylic &mdash; more forgiving on impact, easier to repair</span>
+</div>
+
+<div class="feature-card">
+  <h4>Rigidity &amp; Feel Underfoot</h4>
+  <div class="two-col">
+    <div>
+      <p><strong>Steel enamel:</strong> Depends on thickness. 3.5mm steel (Kaldewei Saniform/Cayono/Puro, Bette Select) feels rock-solid. You can stand confidently. Budget 1.5&ndash;2mm steel will flex slightly underfoot, especially in the centre of longer baths. This flex is noticeable and can feel unsettling.</p>
+    </div>
+    <div>
+      <p><strong>Acrylic:</strong> Can flex underfoot if the base isn't well-supported. The V&amp;B Targa has a solid base board to prevent this. Proper installation (full mortar bed underneath) is critical for acrylic &mdash; without it, the floor of the bath can feel spongy.</p>
+    </div>
+  </div>
+  <span class="verdict">Winner: Premium steel enamel (3.5mm) &mdash; inherently rigid without needing installation tricks</span>
+</div>
+
+<div class="info-box green-box" style="margin-top: 1.5rem;">
+  <h2>Bottom Line</h2>
+  <p>For a <strong>drop-in bath cemented into a tiled hob</strong> (your situation), steel enamel is the stronger choice. Replacement means demolishing tilework, so longevity matters. The 30&ndash;50 year lifespan, zero-fuss cleaning, and colour stability are compelling. The "cold to touch" downside is a few seconds of discomfort that most people quickly stop noticing.</p>
+  <p style="margin-top: 0.5rem;">If you go steel enamel, invest in <strong>3.5mm steel</strong> (Kaldewei Saniform Plus at $999 is the sweet spot) rather than saving $300 on a 1.5&ndash;2mm budget bath you'll feel flex every time you step in.</p>
+  <p style="margin-top: 0.5rem;">The only acrylic worth considering here is the <strong>V&amp;B Targa</strong> ($1,099) &mdash; it's a quality product with lumbar supports and a solid base. But its 10-year warranty vs 30 years on the Kaldewei tells you something about expected lifespan.</p>
+</div>
+
+</div><!-- tab-materials -->
+
+
+<!-- ================================================================ -->
+<!-- TAB 3: DEPTH & HEIGHT                                             -->
+<!-- ================================================================ -->
+<div id="tab-depth" class="tab-panel">
+
+<h2 class="section-title">Understanding Bath Depth</h2>
+
+<div class="guide-section">
+<h3>The Three "Depths" Nobody Explains</h3>
+<p>Bath depth is confusing because three different numbers all get called "depth":</p>
+
+<div class="depth-diagram">
+              &larr;&mdash;&mdash;&mdash;&mdash; External Height (H) &mdash;&mdash;&mdash;&mdash;&rarr;
+    __________|_____________________________________________|__________
+   |   rim    |                                             |   rim   |  &larr; Rim: ~15-25mm
+   |__________|                                             |_________|
+              |          &uarr;                                  |
+              |          | Overflow position                 |
+              |          | (30-50mm below rim)                |
+              |          &darr;                                  |
+              |  - - - - - - - water line - - - - - - - - -  |  &larr; Usable water depth
+              |                                              |
+              |                                              |
+              |______________________________________________|
+              |              base: ~15-25mm                  |
+              |______________________________________________|
+
+  External Height (H):    What the spec sheet says (e.g. 420mm)
+  Internal Depth:         H minus rim minus base (e.g. 420 - 20 - 20 = ~380mm)
+  Usable Water Depth:     Internal depth minus overflow gap (e.g. 380 - 40 = ~340mm)
+</div>
+
+<div class="info-box orange-box">
+  <h2>Key Insight</h2>
+  <p>The spec sheet says "420mm" but you're actually soaking in about <strong>330&ndash;350mm of water</strong>.
+  That's the distance from the bottom of the bath to the overflow hole (where excess water drains).
+  Every bath loses ~70&ndash;90mm from the stated external height.</p>
+</div>
+</div>
+
+<div class="guide-section">
+<h3>What Depth Means for Different Body Sizes</h3>
+
+<p>In a 1600mm bath, you're semi-reclined with knees bent. The key question is: <strong>does the water cover your torso?</strong></p>
+
+<table class="height-table">
+  <thead>
+    <tr><th>Person Height</th><th>Approx. Torso (hip to shoulder)</th><th>375mm bath (Nueva)</th><th>390mm bath (Eurowa, Envy, Bristol)</th><th>410&ndash;420mm bath (most models)</th><th>440mm bath (Targa)</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>150&ndash;160cm</strong> (shorter adult)</td>
+      <td>~40&ndash;45cm</td>
+      <td class="ok">Water to mid-chest. Shoulders exposed. Adequate.</td>
+      <td class="good">Water to upper chest. Comfortable.</td>
+      <td class="good">Water covers most of torso. Very comfortable.</td>
+      <td class="good">Deep soak. Excellent coverage.</td>
+    </tr>
+    <tr>
+      <td><strong>160&ndash;170cm</strong> (average)</td>
+      <td>~45&ndash;50cm</td>
+      <td class="tight">Water to lower chest. Arms and shoulders cold. Feels shallow.</td>
+      <td class="ok">Water to mid-chest. Acceptable but not luxurious.</td>
+      <td class="good">Water to upper chest. Comfortable soak.</td>
+      <td class="good">Deep, satisfying soak.</td>
+    </tr>
+    <tr>
+      <td><strong>170&ndash;180cm</strong> (taller)</td>
+      <td>~50&ndash;55cm</td>
+      <td class="tight">Shallow. Belly and chest exposed. Disappointing.</td>
+      <td class="tight">Water to lower-mid chest. Workable but not great.</td>
+      <td class="ok">Water to mid-upper chest. Good.</td>
+      <td class="good">Water covers torso well. Comfortable.</td>
+    </tr>
+    <tr>
+      <td><strong>180cm+</strong> (tall)</td>
+      <td>~55cm+</td>
+      <td class="tight">Too shallow. Knees up, torso exposed.</td>
+      <td class="tight">Shallow. More of a wash than a soak.</td>
+      <td class="ok">Adequate. Water to mid-chest.</td>
+      <td class="ok">Best option. Still not as deep as a 1700mm bath would be.</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="info-box blue-box">
+  <h2>Recline Angle Matters</h2>
+  <p>In a 1600mm bath, you recline more than in a 1700mm bath (less room to stretch out, so you slide down more).
+  This is actually <strong>good for depth</strong> &mdash; more of your body is below the waterline.
+  A shorter person (under 170cm) in a 1600mm bath with 410&ndash;420mm external height will be very comfortable.
+  The water effectively reaches higher up your body because you're more reclined.</p>
+</div>
+</div>
+
+<div class="guide-section">
+<h3>Depth vs. Capacity: They Don't Always Correlate</h3>
+
+<p>You'd expect a deeper bath to hold more water. But interior wall angle matters hugely:</p>
+
+<table class="height-table">
+  <thead>
+    <tr><th>Model</th><th>External Height</th><th>Capacity</th><th>Why?</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Kaldewei Cayono</td><td>410mm</td><td>107L</td><td>Steep, near-vertical walls &rarr; wide bottom &rarr; more volume</td></tr>
+    <tr><td>Bette Select</td><td>420mm</td><td>119L</td><td>Deeper + moderate wall angle &rarr; generous volume</td></tr>
+    <tr><td>Kaldewei Puro</td><td>420mm</td><td>105L</td><td>Sloping backrest eats into volume despite being deep</td></tr>
+    <tr><td>Kaldewei Saniform Plus</td><td>410mm</td><td>93L</td><td>Ergonomic body-form (tapered) reduces volume</td></tr>
+    <tr><td>Paco Jaanson Nueva</td><td>375mm</td><td>155L</td><td>Wide, flat interior &mdash; not deep but very open plan</td></tr>
+    <tr><td>Posh Bristol</td><td>390mm</td><td>230L</td><td>Suspiciously high &mdash; likely measured to brim, not overflow</td></tr>
+  </tbody>
+</table>
+
+<div class="info-box purple-box">
+  <h2>The Cayono Trick</h2>
+  <p>The Kaldewei Cayono achieves 107L capacity at only 410mm height because its walls are almost vertical. This means a wider, flatter base (good for standing/showering) and more water volume per mm of depth. If you want maximum water immersion without a tall bath, the Cayono's steep-sided design is the most efficient.</p>
+</div>
+</div>
+
+<div class="guide-section">
+<h3>What About Getting In and Out?</h3>
+<p>External height determines how high you step over the hob to get in. But in a drop-in installation, <strong>hob height is independent of bath depth</strong> &mdash; your builder sets the hob height. The bath drops in, and only the rim sits at hob level. So a 440mm deep bath doesn't mean a 440mm step-over &mdash; the builder can set the hob at whatever height works.</p>
+<p>Typical hob height: 500&ndash;550mm from floor (about knee height). This is comfortable for most people to step over.</p>
+</div>
+
+<div class="guide-section">
+<h3>Depth Recommendation for Your Household</h3>
+<div class="info-box green-box">
+  <h2>For Shorter Adults (under ~175cm)</h2>
+  <p><strong>410&ndash;420mm external height is ideal.</strong> You'll get a comfortable soak with water to your upper chest. The 375&ndash;390mm baths will feel shallow &mdash; you'll notice the difference every time you bathe.</p>
+  <p style="margin-top: 0.5rem;">Best options: Bette Start ($649, 420mm), Kaldewei Saniform Plus ($999, 410mm), Bette Select ($1,039, 420mm), Kaldewei Cayono ($1,376, 410mm but steep sides = more water around you).</p>
+</div>
+</div>
+
+</div><!-- tab-depth -->
+
+
+<!-- ================================================================ -->
+<!-- TAB 4: COMFORT                                                    -->
+<!-- ================================================================ -->
+<div id="tab-comfort" class="tab-panel">
+
+<h2 class="section-title">Comfort Guide</h2>
+<p>Beyond dimensions, these design details determine whether a bath is pleasant or disappointing to use.</p>
+
+<div class="feature-card">
+  <h4>Back Angle &amp; Neck Support</h4>
+  <p>The <strong>slope of the backrest</strong> is the single biggest comfort factor and the hardest to assess from specs alone.</p>
+  <ul>
+    <li><strong>Gentle slope (30&ndash;40&deg;)</strong> &mdash; More upright. Less neck strain, easier to read or use a phone. But less immersive. Examples: Kaldewei Saniform Plus, Bette Form.</li>
+    <li><strong>Steeper slope (40&ndash;55&deg;)</strong> &mdash; More reclined, deeper soak, more relaxing. But your neck has no support unless you use a bath pillow or rest your head on the rim/hob. Example: Kaldewei Puro.</li>
+  </ul>
+  <p><strong>Neck support solutions:</strong></p>
+  <ul>
+    <li><strong>Built-in lumbar supports:</strong> Only the V&amp;B Targa explicitly has these (integral moulded lumbar supports). This is a genuine comfort advantage.</li>
+    <li><strong>Hob/rim as headrest:</strong> In a drop-in installation, the tiled hob surround acts as a flat surface behind your head. If you add extra hob width at the head end (your plan for 100&ndash;150mm extra), you create a natural headrest platform. A folded towel on the hob is the classic solution.</li>
+    <li><strong>Bath pillows:</strong> Suction-cup bath pillows ($15&ndash;40) work on all models. They grip better on steel enamel than on acrylic.</li>
+    <li><strong>Rim width matters:</strong> A wider rim (tiling lip) gives you more surface to rest your head/arms on. Island-style baths (no lip) have a narrow rim &mdash; less comfortable for resting on.</li>
+  </ul>
+  <div class="info-box blue-box">
+    <h2>Your Head-End Hob Plan</h2>
+    <p>Your plan to add 100&ndash;150mm of extra tiled hob at the head (sloped) end is excellent for comfort. This creates a gently sloped tiled surface right behind your head &mdash; essentially a built-in headrest. It's much more comfortable than a narrow bath rim. Consider using slightly larger-format tiles for this area to avoid grout lines under your head.</p>
+  </div>
+</div>
+
+<div class="feature-card">
+  <h4>Interior Width &amp; Shoulder Room</h4>
+  <p>External width is 700mm for most models (740mm for Vizzini Oasis). But <strong>internal width</strong> is what you feel:</p>
+  <ul>
+    <li><strong>Steep-walled baths</strong> (Cayono) &mdash; Internal width is close to external width. Your shoulders have more room. You can move your arms freely.</li>
+    <li><strong>Tapered baths</strong> (Saniform Plus, Eurowa) &mdash; The interior narrows toward the bottom. The top is 700mm but the bottom might be 400&ndash;450mm. Feels more snug. Can feel "hugging" or "cramped" depending on your build.</li>
+    <li><strong>Centre-waste baths</strong> (V&amp;B Targa, Bette Select) &mdash; Symmetrical shape means both ends slope. No dedicated "foot end" &mdash; both ends are comfortable. Good for two-person use (facing each other, legs interleaved).</li>
+  </ul>
+  <p>The Kaldewei Eurowa has published internal dimensions: 1430mm top length narrowing to 1050mm at the bottom, 550mm top width narrowing to 390mm at the bottom. So you lose about 150mm of width from exterior to interior floor.</p>
+</div>
+
+<div class="feature-card">
+  <h4>Foot Brace</h4>
+  <p>You specifically mentioned wanting "something to push your feet against" &mdash; this is a real comfort factor.</p>
+  <ul>
+    <li><strong>Single-ended baths</strong> (waste at one end) &mdash; The foot end is a vertical or near-vertical wall. Perfect for bracing your feet. You push against it to stop yourself sliding forward. This is the most satisfying arrangement. Models: all Kaldewei models, Bette Form, Bette Start, Parisi Envy, Paco Jaanson Nueva, Posh Bristol.</li>
+    <li><strong>Centre-waste baths</strong> (V&amp;B Targa, Bette Select) &mdash; Both ends slope. No vertical foot wall. Your feet slide on a slope. Less satisfying for bracing. Better for two-person bathing but less ideal for solo.</li>
+  </ul>
+  <span class="verdict">For foot bracing: choose a single-ended (end-waste) bath</span>
+</div>
+
+<div class="feature-card">
+  <h4>Bottom Surface &amp; Standing</h4>
+  <p>If anyone will shower while standing in the bath (kids, occasional use), the bottom surface matters:</p>
+  <ul>
+    <li><strong>Flat bottom:</strong> The Kaldewei Cayono is specifically designed with a flat, wide bottom for comfortable standing. Marketed as a shower-bath.</li>
+    <li><strong>Curved/contoured bottom:</strong> Most other baths have some curvature or contouring to the base for lying comfort, which makes standing less stable.</li>
+    <li><strong>Anti-slip:</strong> The Paco Jaanson Nueva lists an anti-slip finish. Kaldewei and Bette offer anti-slip coatings as optional upgrades (Kaldewei "Antislip" or "Secure Plus", Bette "Anti-Slip Pro"). These are worth considering, especially for households with older people or children.</li>
+  </ul>
+</div>
+
+<div class="feature-card">
+  <h4>Bathing Length vs. External Length</h4>
+  <p>A 1600mm bath doesn't give you 1600mm to lie in. The usable bathing length depends on wall angles:</p>
+  <ul>
+    <li><strong>Bette Select:</strong> 1,200mm bathing length (from 1600mm external) &mdash; you lose 400mm to the two sloped ends (it's a centre-waste)</li>
+    <li><strong>Single-ended baths:</strong> Typically ~1,250&ndash;1,350mm of usable length (you lose the back slope + foot wall thickness)</li>
+    <li><strong>Steep-walled (Cayono):</strong> Closer to ~1,350&ndash;1,400mm usable &mdash; steep walls waste less space</li>
+  </ul>
+  <p>For someone 165cm tall, a 1,250mm bathing length means knees bent at roughly 90&deg; when semi-reclined. For someone 155cm, knees are bent less &mdash; more comfortable.</p>
+</div>
+
+<div class="feature-card">
+  <h4>Comfort Summary by Model</h4>
+  <table class="comparison-table">
+    <thead>
+      <tr><th>Model</th><th>Back Slope</th><th>Foot Brace</th><th>Interior Shape</th><th>Standing</th><th>Best For</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Kaldewei Puro</td><td>Single slope, generous angle</td><td>Yes (end waste)</td><td>Wide, deep</td><td>Fair</td><td>Long solo soaking</td></tr>
+      <tr><td>Kaldewei Cayono</td><td>Single slope</td><td>Yes (end waste)</td><td>Steep walls, very wide floor</td><td>Excellent (flat base)</td><td>Shower-bath combo</td></tr>
+      <tr><td>Kaldewei Saniform Plus</td><td>Ergonomic body-form</td><td>Yes (end waste)</td><td>Tapered/contoured</td><td>Fair</td><td>Traditional bathing</td></tr>
+      <tr><td>Bette Select</td><td>Dual slopes (centre waste)</td><td>No (both ends slope)</td><td>Symmetrical, generous</td><td>Good (generous standing area)</td><td>Two-person / shower-over</td></tr>
+      <tr><td>Bette Form</td><td>Ergonomic sloping back</td><td>Yes (end waste)</td><td>Classic single-ended</td><td>Fair</td><td>Traditional bathing</td></tr>
+      <tr><td>V&amp;B Targa</td><td>Dual slopes with lumbar support</td><td>No (centre waste)</td><td>Wide, contoured</td><td>Fair</td><td>Comfort-focused soaking</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="info-box green-box">
+  <h2>Recommendation</h2>
+  <p>Given your priorities (foot brace, head-end hob for neck support, not too tall), the best comfort picks are:</p>
+  <ul>
+    <li><strong>Kaldewei Cayono ($1,376)</strong> &mdash; steep walls give the most interior space per mm. Flat bottom for standing. End waste for foot bracing. 107L capacity.</li>
+    <li><strong>Kaldewei Saniform Plus ($999)</strong> &mdash; classic ergonomic body-form. End waste. 3.5mm steel. The "default good choice."</li>
+    <li><strong>Kaldewei Puro ($1,984)</strong> &mdash; if budget allows, the most generous single-slope design for deep reclining. Premium everything.</li>
+  </ul>
+  <p>Avoid the centre-waste models (V&amp;B Targa, Bette Select) if foot bracing is important to you.</p>
+</div>
+
+</div><!-- tab-comfort -->
+
+
+<!-- ================================================================ -->
+<!-- TAB 5: FEATURES & JARGON                                          -->
+<!-- ================================================================ -->
+<div id="tab-features" class="tab-panel">
+
+<h2 class="section-title">Features &amp; Jargon Explained</h2>
+<p>Bath product listings are full of terms that aren't self-explanatory. Here's what they all mean.</p>
+
+<div class="feature-card">
+  <h4>Island Style vs. Tile Lip (Tiling Bead)</h4>
+  <p>This is the most important installation distinction and affects how your bath looks once built in.</p>
+  <div class="two-col">
+    <div class="info-box grey-box">
+      <h2>Tile Lip (Tiling Bead)</h2>
+      <p>A flat flange that extends 20&ndash;50mm outward from the top edge of the bath, all the way around. Tiles overlap onto this lip, creating a waterproof seal. The tile sits <em>on top of</em> the lip, hiding the junction.</p>
+      <p><strong>Pros:</strong> Easy to waterproof. Forgiving installation &mdash; small gaps are hidden by the tile overlap. Better seal against water ingress.</p>
+      <p><strong>Cons:</strong> The rim is visible as a slightly raised edge under the tile. Less clean/modern look.</p>
+      <p><strong>Models with tile lip:</strong> Bette Start, Bette Form, Vizzini Oasis (optional +$12).</p>
+    </div>
+    <div class="info-box grey-box">
+      <h2>Island Style</h2>
+      <p>No lip. The bath has a clean, narrow rim &mdash; essentially just the rolled edge of the steel or acrylic. It drops into the hob opening and the tiles butt up to the edge of the bath, with silicone sealing the gap.</p>
+      <p><strong>Pros:</strong> Cleaner, more modern look. Flush top. The bath rim is barely visible.</p>
+      <p><strong>Cons:</strong> Requires precise cutting of the hob opening. The silicone seal needs to be well-done and maintained. Slightly higher risk of water ingress if silicone fails.</p>
+      <p><strong>Models that are island style:</strong> Paco Jaanson Nueva, Posh Bristol.</p>
+    </div>
+  </div>
+  <p>Most baths in this lineup can be installed either way. Kaldewei baths have a rim design that works for both &mdash; your installer can tile over the rim or butt up to it.</p>
+</div>
+
+<div class="feature-card">
+  <h4>Overflow</h4>
+  <p>A hole near the top of the bath (usually 30&ndash;50mm below the rim) connected to a pipe that drains excess water before the bath overflows onto the floor.</p>
+  <ul>
+    <li><strong>"With overflow"</strong> &mdash; the bath has a pre-drilled hole and usually comes with the overflow fitting (chrome, white, or matt black cover plate + connecting pipe).</li>
+    <li><strong>"Without overflow" / "No overflow"</strong> &mdash; no hole drilled. The bath can overflow. Some people prefer this because the overflow limits how deep you can fill the bath (water drains out once it reaches the overflow hole). Without it, you can fill higher &mdash; but at the risk of flooding if you forget.</li>
+    <li><strong>"Side overflow"</strong> (Kaldewei Puro) &mdash; overflow on the side wall instead of the end wall. Different aesthetic, same function.</li>
+  </ul>
+  <div class="info-box orange-box">
+    <h2>Do you need an overflow?</h2>
+    <p><strong>Recommended: yes.</strong> Australian plumbing codes generally require an overflow for insurance and building compliance. Even if you could skip it, the downside of a forgotten-tap flood (water damage, insurance claim) far outweighs the extra 20&ndash;30mm of fill depth you'd gain. Most baths that come "without overflow" can have one added &mdash; the hole just needs to be drilled (steel baths) or cut (acrylic).</p>
+  </div>
+</div>
+
+<div class="feature-card">
+  <h4>Waste (Plug &amp; Waste)</h4>
+  <p>The drain hole at the bottom of the bath and the mechanism that opens/closes it.</p>
+  <ul>
+    <li><strong>Pop-up waste:</strong> Press the plug to close it, press again to open. Connected by a mechanism under the bath. The most common modern type.</li>
+    <li><strong>Plug waste:</strong> Traditional rubber or chrome plug on a chain or pop-in plug. Simpler, cheaper, nothing to go wrong.</li>
+    <li><strong>"Waste sold separately"</strong> &mdash; the bath has a drain hole but you need to buy the waste fitting. Standard size is 40mm (most baths) or 52mm (Bette models). Make sure you buy the right size.</li>
+    <li><strong>End waste:</strong> Drain at the foot end (single-ended baths). You lie with the slope behind you and the drain is at your feet.</li>
+    <li><strong>Centre waste:</strong> Drain in the middle of the base (V&amp;B Targa, Bette Select). Allows bathing from either end.</li>
+  </ul>
+</div>
+
+<div class="feature-card">
+  <h4>Bath Filler (Integrated Filler / Multifiller)</h4>
+  <p>Instead of a traditional tap/spout mounted on the wall or on the bath rim, an <strong>integrated bath filler</strong> delivers water through the overflow hole or a special fitting built into the bath itself.</p>
+  <ul>
+    <li><strong>Kaldewei Multifiller:</strong> Water enters through the overflow cover plate. No visible spout. Very clean aesthetic. Requires specific plumbing setup.</li>
+    <li><strong>Bette integrated filler:</strong> Water enters through a special fitting in the bath rim. Available as an upgrade on the Bette Select.</li>
+  </ul>
+  <p>These are premium upgrades ($200&ndash;$500+ extra). They look great but limit your future options if the mechanism fails. A wall-mounted spout is simpler, cheaper, and easier to replace.</p>
+</div>
+
+<div class="feature-card">
+  <h4>Leg Set / Bath Feet</h4>
+  <p>Adjustable metal feet that bolt onto the underside of the bath, raising it off the floor and allowing levelling.</p>
+  <ul>
+    <li><strong>When you need them:</strong> If the bath sits on a flat surface (e.g. concrete slab) without a mortar bed, legs hold it at the right height and allow plumbing access underneath.</li>
+    <li><strong>When you don't:</strong> If your installer beds the bath in mortar/sand (common for drop-in installations), legs aren't necessary. The mortar supports the bath evenly and provides better sound insulation than legs.</li>
+    <li><strong>Cost:</strong> ~$50&ndash;$100 as an add-on (e.g. Kaldewei leg set $79).</li>
+    <li><strong>Height-adjustable:</strong> Typically 540&ndash;600mm total height with legs fitted. Useful for matching a specific hob height.</li>
+  </ul>
+  <p>The V&amp;B Targa comes with adjustable feet included. Most other baths sell them separately.</p>
+</div>
+
+<div class="feature-card">
+  <h4>Anti-Vibration Mat / Sound Dampening</h4>
+  <p>Self-adhesive pads applied to the underside of a steel bath to reduce noise from water hitting the metal and to dampen vibration.</p>
+  <ul>
+    <li><strong>Bette:</strong> Includes sound-dampening anti-vibration mats on the Select and Form models.</li>
+    <li><strong>Kaldewei:</strong> Optional anti-noise pads available as accessories.</li>
+    <li><strong>DIY alternative:</strong> Expanding foam sprayed on the underside of the bath before installation achieves a similar result. Many plumbers do this routinely for steel baths.</li>
+  </ul>
+  <p>In a drop-in installation with a mortar bed, noise is already significantly reduced because the mortar cushions the bath. Anti-vibration mats are a nice-to-have, not essential.</p>
+</div>
+
+<div class="feature-card">
+  <h4>Anti-Slip</h4>
+  <p>A textured or coated surface on the bottom of the bath to prevent slipping when standing.</p>
+  <ul>
+    <li><strong>Paco Jaanson Nueva:</strong> Comes with anti-slip finish as standard.</li>
+    <li><strong>Kaldewei options:</strong> "Antislip" (textured enamel dots on the base) or "Secure Plus" (invisible coating, doesn't change appearance). Add ~$100&ndash;$200.</li>
+    <li><strong>Bette:</strong> "Anti-Slip Pro" (textured surface). Add ~$100&ndash;$150.</li>
+    <li><strong>Aftermarket:</strong> Non-slip bath stickers or mats are a cheap alternative ($10&ndash;$30) but less elegant.</li>
+  </ul>
+</div>
+
+<div class="feature-card">
+  <h4>Drop-In vs. Inset vs. Built-In vs. Undermount</h4>
+  <p>These terms are used interchangeably by Australian retailers, but there are subtle differences:</p>
+  <ul>
+    <li><strong>Drop-in / Inset:</strong> Bath drops into a pre-built hob (frame). The rim sits on top of the hob. Tiles finish up to or over the rim. <em>This is what you're doing.</em></li>
+    <li><strong>Built-in:</strong> Same as drop-in. Just another name.</li>
+    <li><strong>Undermount:</strong> Bath is mounted from below the bench/hob, with the rim <em>below</em> the tile surface. Creates a completely flush look. Requires specific rim design. More complex installation. Not all baths support this.</li>
+    <li><strong>Freestanding:</strong> Sits on the floor, exposed on all sides. Not relevant to your search.</li>
+    <li><strong>Back-to-wall:</strong> Sits on the floor, pushed against a wall with a finished front panel. Not relevant either.</li>
+  </ul>
+</div>
+
+<div class="feature-card">
+  <h4>Drain Size: 40mm vs. 52mm</h4>
+  <p>The diameter of the drain hole in the bath.</p>
+  <ul>
+    <li><strong>40mm:</strong> Standard Australian size. Most wastes and plumbing fittings are 40mm. Kaldewei, Parisi, Vizzini, Paco Jaanson, Posh Bristol all use 40mm.</li>
+    <li><strong>52mm:</strong> European standard used by Bette. You'll need a 52mm waste fitting (less common in Australian hardware stores but readily available from bathroom specialists).</li>
+  </ul>
+  <p>The 52mm drain empties slightly faster, but the difference is negligible. Just make sure you buy the matching waste size.</p>
+</div>
+
+<div class="feature-card">
+  <h4>BetteGlaze / Glass Enamel / Vitreous Enamel</h4>
+  <p>All names for the same thing: a glass-based coating fused to steel at very high temperatures (~850&deg;C). The result is a non-porous, glass-hard surface that's scratch-resistant, chemical-resistant, and hygienic. It won't fade, stain, or harbour bacteria. Every steel bath in this lineup has this type of coating &mdash; the brand names (BetteGlaze, Kaldewei steel enamel, porcelain enamel) are just marketing.</p>
+</div>
+
+</div><!-- tab-features -->
+
+
+</div><!-- .container -->
+
+<p style="text-align: center; color: #999; margin: 2rem 0; font-size: 0.8rem;">
+  Generated March 2026. Prices and availability subject to change.
+</p>
+
+<script>
+function switchTab(tabId) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + tabId).classList.add('active');
+  event.target.classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function sortCards(field) {
+  const container = document.getElementById('cards');
+  const cards = Array.from(container.querySelectorAll('.bath-card'));
+  document.querySelectorAll('.sort-bar button').forEach(b => b.classList.remove('active'));
+  event.target.classList.add('active');
+  cards.sort((a, b) => {
+    let av = parseFloat(a.dataset[field]) || 0;
+    let bv = parseFloat(b.dataset[field]) || 0;
+    if (field === 'depth' || field === 'capacity' || field === 'warranty') return bv - av;
+    return av - bv;
+  });
+  cards.forEach(card => container.appendChild(card));
+}
+</script>
+</body>
+</html>
